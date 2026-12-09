@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Players | TierCore</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .directory { max-width: 1200px; margin: 0 auto; padding: 75px 6%; }
+    .directory-head { margin-bottom: 35px; }
+    .directory-head h1 { font-size: clamp(2.5rem, 7vw, 5rem); margin: 12px 0; }
+    .directory-head h1 span { color: var(--purple); }
+    .directory-head p { color: var(--muted); }
+    .directory-tools { display: flex; flex-wrap: wrap; gap: 12px; margin: 30px 0; }
+    .directory-tools input, .directory-tools select {
+      min-height: 48px; padding: 0 16px; color: var(--text);
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 10px; outline: none; font: inherit;
+    }
+    .directory-tools input { flex: 1; min-width: 220px; }
+    .directory-tools select { min-width: 160px; }
+    .directory-tools input:focus, .directory-tools select:focus {
+      border-color: var(--purple); box-shadow: 0 0 0 3px #bd82ff20;
+    }
+    .directory-count { color: var(--muted); font-size: .9rem; margin-bottom: 16px; }
+    .empty-directory {
+      padding: 75px 20px; text-align: center; background: var(--panel);
+      border: 1px solid var(--border); border-radius: 18px;
+    }
+    .empty-directory .symbol { font-size: 3rem; margin-bottom: 15px; }
+    .empty-directory h2 { margin: 0 0 10px; }
+    .empty-directory p { color: var(--muted); margin: 0 auto 22px; max-width: 480px; }
+    .directory-link {
+      display: inline-block; padding: 12px 20px; border-radius: 9px;
+      background: var(--purple); color: #100a18; font-weight: 800;
+    }
+    @media(max-width:600px) {
+      .directory { padding: 55px 5%; }
+      .directory-tools { flex-direction: column; }
+      .directory-tools input, .directory-tools select { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">TIER<span>CORE</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="index.html#tiers">Tierlist</a>
+      <a href="rankings.html">Rankings</a>
+      <a href="index.html#modes">Gamemodes</a>
+      <a href="information.html">Information</a>
+      <a href="players.html">Players</a>
+      <a href="index.html#founders">Founders</a>
+    </nav>
+    <a class="join" href="https://discord.gg/apXsDyJeb" target="_blank" rel="noopener">Join Discord ↗</a>
+  </header>
+
+  <main class="directory">
+    <div class="directory-head">
+      <p class="eyebrow">TIERCORE COMPETITIVE NETWORK</p>
+      <h1>PLAYER <span>DIRECTORY.</span></h1>
+      <p>Discover ranked Minecraft competitors across every supported gamemode.</p>
+    </div>
+
+    <div class="directory-tools">
+      <input id="playerSearch" type="search" placeholder="Search Minecraft username..." aria-label="Search players">
+      <select id="tierFilter" aria-label="Filter by tier">
+        <option value="">All Tiers</option>
+        <option>HT1</option><option>HT2</option><option>HT3</option>
+        <option>HT4</option><option>HT5</option>
+        <option>LT1</option><option>LT2</option><option>LT3</option>
+        <option>LT4</option><option>LT5</option>
+      </select>
+      <select id="modeFilter" aria-label="Filter by gamemode">
+        <option value="">All Gamemodes</option>
+        <option>Sword</option><option>Axe</option><option>Crystal</option>
+        <option>UHC</option><option>NethPot</option><option>DiaPot</option>
+        <option>SMP</option><option>Lifesteal</option><option>Vanilla</option>
+        <option>Mace</option><option>Cart PvP</option><option>Bow</option>
+        <option>Trident</option><option>Bedrock</option><option>Pot</option>
+        <option>OP</option>
+      </select>
+    </div>
+
+    <p class="directory-count" id="playerCount">0 ranked players</p>
+
+    <section class="empty-directory" id="emptyState">
+      <div class="symbol">⌕</div>
+      <h2>No Players Ranked Yet</h2>
+      <p>The player directory is ready. Ranked competitors will appear here when official TierCore rankings are added.</p>
+      <a class="directory-link" href="https://discord.gg/apXsDyJeb" target="_blank" rel="noopener">Join the Community ↗</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 TIERCORE. All Rights Reserved.</p>
+    <p>Competitive Minecraft Rankings.</p>
+  </footer>
+</body>
+</html>
