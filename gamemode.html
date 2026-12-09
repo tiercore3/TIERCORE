@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gamemode Tiers | TierCore</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <div class="logo">TIERCORE.</div>
+ <nav><a href="index.html">Home</a><a href="index.html#modes">Gamemodes</a></nav>
+ <a class="join" href="https://discord.gg/apXsDyJeb">JOIN DISCORD ↗</a>
+</header>
+<main>
+<section>
+ <div class="tag">TIERCORE COMPETITIVE RANKINGS</div>
+ <h1 id="modeTitle">GAMEMODE <span>TIERS.</span></h1>
+ <p class="sub">Official player rankings will appear here when published.</p>
+ <div class="board" id="modeBoard"></div>
+ <p class="sub" style="margin-top:25px">No players have been ranked yet.</p>
+ <a class="btn secondary" href="index.html#modes">← ALL GAMEMODES</a>
+</section>
+</main>
+<footer><b>TIERCORE.</b><span>Competitive Minecraft PvP Rankings</span></footer>
+<script>
+const params = new URLSearchParams(window.location.search);
+const mode = params.get("mode") || "Sword";
+const safeMode = mode.replace(/[<>]/g, "");
+document.title = safeMode + " Tiers | TierCore";
+document.getElementById("modeTitle").innerHTML =
+  safeMode.toUpperCase() + ' <span>TIERS.</span>';
+
+const tiers = ["HT1","HT2","HT3","HT4","HT5","LT1","LT2","LT3","LT4","LT5"];
+document.getElementById("modeBoard").innerHTML = tiers.map(tier => `
+ <div class="tier">
+  <strong>${tier}</strong>
+  <div>No players ranked yet</div>
+ </div>
+`).join("");
+</script>
+</body>
+</html>
