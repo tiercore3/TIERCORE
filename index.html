@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TierCore | Minecraft PvP Rankings</title>
+<meta name="theme-color" content="#090811">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#090811;color:#f7f4ff;font-family:Arial,sans-serif}
+header{height:82px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #292238;position:sticky;top:0;background:#090811ed;backdrop-filter:blur(15px);z-index:5}
+.logo{font-size:27px;font-weight:900;letter-spacing:2px;color:#bd82ff}
+nav{display:flex;gap:25px}
+nav a{color:#aaa1ba;text-decoration:none;font-size:14px}
+nav a:hover{color:#d5aaff}
+.join{background:#a64dff;color:white;padding:12px 19px;border-radius:8px;text-decoration:none;font-weight:bold}
+.hero{padding:110px 8% 95px;background:radial-gradient(ellipse at 75% 20%,#49206a66,transparent 48%),linear-gradient(130deg,#100b1c,#090811 70%);min-height:520px}
+.tag{color:#c28aff;letter-spacing:4px;font-size:12px;font-weight:bold}
+h1{font-size:clamp(48px,8vw,90px);line-height:1.02;margin:25px 0;max-width:850px}
+h1 span{color:#bd82ff}
+.hero p{color:#aaa1ba;line-height:1.8;max-width:560px}
+.actions{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap}
+.btn{padding:15px 22px;border-radius:8px;text-decoration:none;font-weight:bold}
+.primary{background:#a64dff;color:white}
+.secondary{border:1px solid #55416e;color:white}
+section{padding:75px 8%}
+.section-title{font-size:35px;margin-bottom:12px}
+.sub{color:#9991a9;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:15px}
+.mode{padding:25px;background:#15111f;border:1px solid #30253e;border-radius:12px;text-decoration:none;color:white;transition:.25s}
+.mode:hover{transform:translateY(-6px);border-color:#ad66f4;box-shadow:0 10px 35px #8b35ff20}
+.mode b{font-size:18px}.mode p{color:#92899e;font-size:13px;margin-top:10px}
+.board{border:1px solid #30253e;border-radius:13px;overflow:hidden}
+.tier{display:grid;grid-template-columns:90px 1fr;border-bottom:1px solid #30253e;min-height:65px}
+.tier:last-child{border:0}
+.tier strong{display:grid;place-items:center;background:#251735;color:#d8b3ff}
+.tier div{display:flex;align-items:center;padding:15px;color:#716a7d;font-size:13px}
+.founders{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.founder{padding:28px;background:#15111f;border:1px solid #30253e;border-radius:13px}
+.founder h3{margin-bottom:9px}.founder p{color:#a49bad;font-size:13px;margin-bottom:20px}
+footer{padding:35px 8%;border-top:1px solid #30253e;color:#827a8d;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:700px){header{padding:0 5%}nav{display:none}.hero{padding:85px 6%}section{padding:60px 6%}}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">TIERCORE.</div>
+ <nav>
+  <a href="#home">Home</a><a href="#tiers">Tierlist</a><a href="#modes">Gamemodes</a><a href="#founders">Founders</a>
+ </nav>
+ <a class="join" href="https://discord.gg/apXsDyJeb" target="_blank">JOIN DISCORD ↗</a>
+</header>
+
+<main>
+<div class="hero" id="home">
+ <div class="tag">MINECRAFT JAVA • COMPETITIVE RANKINGS</div>
+ <h1>PROVE YOUR<br><span>SKILL.</span> EARN YOUR TIER.</h1>
+ <p>The competitive Minecraft PvP tierlist. Explore gamemodes, discover rankings and compete for your place among the best.</p>
+ <div class="actions">
+  <a class="btn primary" href="#tiers">EXPLORE TIERLIST ↗</a>
+  <a class="btn secondary" href="https://discord.gg/apXsDyJeb" target="_blank">JOIN COMMUNITY</a>
+ </div>
+</div>
+
+<section id="tiers">
+ <h2 class="section-title">THE TIER SYSTEM</h2>
+ <p class="sub">Ten competitive divisions. HT1 is the highest tier.</p>
+ <div class="board" id="tierboard"></div>
+</section>
+
+<section id="modes">
+ <h2 class="section-title">GAMEMODES</h2>
+ <p class="sub">Choose a gamemode to explore its rankings.</p>
+ <div class="grid" id="modesgrid"></div>
+</section>
+
+<section id="founders">
+ <h2 class="section-title">THE FOUNDERS</h2>
+ <p class="sub">The people behind TierCore.</p>
+ <div class="founders">
+  <article class="founder">
+   <h3>乂 ʜʏᴘᴇʀsᴘʀɪɴᴛ</h3>
+   <p>MAIN FOUNDER</p>
+   <a class="btn secondary" href="https://www.youtube.com/@HyperSprint-c2m/videos">YouTube ↗</a>
+   <a class="btn secondary" href="https://discord.com/channels/@me/1552726403315798171">Discord ↗</a>
+  </article>
+  <article class="founder">
+   <h3>乂 ᴢʏxᴛʜᴇʙɪʀᴅ</h3>
+   <p>MAIN FOUNDER</p>
+   <a class="btn secondary" href="https://www.youtube.com/@zyxbird">YouTube ↗</a>
+   <a class="btn secondary" href="https://discord.com/channels/@me/1575716851416043600">Discord ↗</a>
+  </article>
+ </div>
+</section>
+</main>
+<footer><b>TIERCORE.</b><span>Competitive Minecraft PvP Rankings</span><a href="https://discord.gg/apXsDyJeb" style="color:#bd82ff">Join Discord ↗</a></footer>
+
+<script>
+const tiers=["HT1","HT2","HT3","HT4","HT5","LT1","LT2","LT3","LT4","LT5"];
+const modes=["Sword","Axe","Crystal","UHC","NethPot","DiaPot","SMP","Lifesteal","Vanilla","Mace","Cart PvP","Bow","Trident","Bedrock","Pot","OP"];
+document.getElementById("tierboard").innerHTML=tiers.map(t=>`<div class="tier"><strong>${t}</strong><div>No players ranked yet</div></div>`).join("");
+document.getElementById("modesgrid").innerHTML=modes.map(m=>`<a class="mode" href="#tiers"><b>${m} Tiers ↗</b><p>View ${m} rankings and tier divisions.</p></a>`).join("");
+</script>
+</body>
+</html>
