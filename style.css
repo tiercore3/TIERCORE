@@ -1,0 +1,113 @@
+
+/* TIERCORE — PREMIUM THEME */
+:root {
+  --bg: #090811;
+  --panel: #15111f;
+  --purple: #bd82ff;
+  --border: #30253e;
+  --muted: #aaa1ba;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+header {
+  box-shadow: 0 8px 35px #0005;
+}
+
+.logo {
+  text-shadow: 0 0 25px #a64dff88;
+}
+
+nav a {
+  transition: color .25s, transform .25s;
+}
+
+nav a:hover {
+  transform: translateY(-2px);
+}
+
+.join, .btn {
+  transition: .25s ease;
+}
+
+.join:hover, .primary:hover {
+  background: #bd82ff;
+  box-shadow: 0 0 25px #a64dff88;
+  transform: translateY(-3px);
+}
+
+.secondary:hover {
+  border-color: var(--purple);
+  background: #bd82ff15;
+}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  right: 8%;
+  top: 15%;
+  border: 1px solid #bd82ff30;
+  border-radius: 50%;
+  box-shadow: 0 0 80px #a64dff20;
+  pointer-events: none;
+}
+
+.hero h1 {
+  animation: appear .9s ease both;
+}
+
+.hero p {
+  animation: appear 1.2s ease both;
+}
+
+.mode, .founder, .board {
+  box-shadow: 0 12px 35px #0003;
+}
+
+.mode:hover {
+  box-shadow: 0 12px 35px #a64dff25;
+}
+
+.tier {
+  transition: background .2s;
+}
+
+.tier:hover {
+  background: #bd82ff0b;
+}
+
+section {
+  animation: appear .8s ease both;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
